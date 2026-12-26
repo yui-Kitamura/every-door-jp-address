@@ -2,11 +2,11 @@
 
 Every Door で日本の住所を自由入力できるプラグインです。[OsmJpPostalMap](https://github.com/yui-Kitamura/OsmJpPostalMap) の階層入力と同じ12項目を、同じ順番で表示します。入力できる部分だけ記入してください。
 
-**Android で地物の種類を日本語で検索するには、[Every Door β を推奨します](https://github.com/yui-Kitamura/every_door/releases/tag/pr-1076-723ce8c)。** 「カフェ」「喫茶店」「珈琲」のどれで検索しても「喫茶店 (jpcafe)」を選べます。
+**Android で地物の種類を日本語で検索するには、[Every Door β を推奨します](https://github.com/yui-Kitamura/every_door/releases/tag/beta-map-refresh-b173e7a)。** 「カフェ」「喫茶店」「珈琲」のどれで検索しても「喫茶店 (jpcafe)」を選べます。
 
-[Every Door β の APK をダウンロード](https://github.com/yui-Kitamura/every_door/releases/download/pr-1076-723ce8c/EveryDoor-PR1076-723ce8c-public-beta.apk)（Android 用・非公式の検証版）
+[Every Door β の APK をダウンロード](https://github.com/yui-Kitamura/every_door/releases/download/beta-map-refresh-b173e7a/EveryDoor-beta-map-refresh.apk)（Android 用・非公式の検証版）
 
-この β 版は [PR #1076](https://github.com/Zverik/every_door/pull/1076) の動作確認用にビルドしたものです。公式版と併用できます。別アプリなので、公式版に導入済みの方も β 版でプラグインをインストールしてください。
+この β 版は [PR #1076](https://github.com/Zverik/every_door/pull/1076) の日本語検索に、保存後の地図更新の修正を加えたものです。旧β版をお使いの方は、アンインストールせずに上書きインストールしてください。プラグインの再導入は不要です。公式版と併用できます。別アプリなので、公式版に導入済みの方も β 版でプラグインをインストールしてください。
 
 **[jp_address.edp をダウンロード](https://raw.githubusercontent.com/yui-Kitamura/every-door-jp-address/main/jp_address.edp)**　·　バージョン 1.0　·　Plugin API 1.1
 
@@ -68,7 +68,7 @@ python -m unittest -v
 
 `build.py` は同梱DBのSHA-256を確認し、`dist/jp_address.edp` を生成します。テストでは配布版と生成結果の内容を比較します。仕様変更時は生成物をリポジトリ直下の配布版にも反映してください。
 
-Android 13 エミュレータの Every Door 7.1 でインストール、喫茶店の新規作成、12項目の端末内保存と再表示を確認しました。同じエミュレータで Every Door β（723ce8c）の「カフェ」「喫茶店」「珈琲」での検索と、喫茶店の住所欄12項目の表示を確認しました。全種別の画面は未検証です。
+Android 13 エミュレータの Every Door 7.1 でインストール、喫茶店の新規作成、12項目の端末内保存と再表示を確認しました。同じエミュレータで Every Door β（723ce8c）の「カフェ」「喫茶店」「珈琲」での検索と、喫茶店の住所欄12項目の表示を確認しました。修正版（b173e7a）では、既存建物の保存直後に地図と簡易画面に住居番号が反映され、詳細を開き直しても12項目が保持されることを確認しました。全種別の画面は未検証です。
 
 ## ライセンス
 
